@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="INNOVEXA CATALYST - A next-generation learning and internship ecosystem designed to bridge the gap between academic knowledge and industry requirements.">
+  <title>INNOVEXA CATALYST - Transform Your Potential</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Dynamic Neural Network Background Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Navigation Bar -->
+  <header>
+    <div class="nav-container">
+      <div class="logo">
+        <img src="logo.jpg" alt="INNOVEXA CATALYST Logo" class="logo-img">
+        <span class="logo-text">INNOVEXA <span>CATALYST</span></span>
+      </div>
+      <nav>
+        <a href="#about" class="nav-link">About Ecosystem</a>
+        <a href="#tracks" class="nav-link">Focus Areas</a>
+        <a href="#process" class="nav-link">Our Pathway</a>
+      </nav>
+      <div class="nav-cta">
+        <button class="btn btn-secondary trigger-modal">Get Started</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+    <div class="hero-content">
+      <div class="badge fade-in">
+        <span class="badge-dot"></span>
+        Now Open for Applications
+      </div>
+      <h1 class="hero-title fade-in-delay-1">
+        Transform Your Potential Into <br>
+        <span class="text-gradient">Professional Excellence</span>
+      </h1>
+      <p class="hero-subtitle fade-in-delay-2">
+        A next-generation learning and internship ecosystem designed to bridge the gap between academic knowledge and industry requirements.
+      </p>
+      <div class="hero-actions fade-in-delay-3">
+        <button class="btn btn-primary btn-large trigger-modal" id="hero-get-started">
+          Get Started
+          <i class="fa-solid fa-arrow-right arrow-icon"></i>
+        </button>
+        <a href="#about" class="btn btn-outline btn-large">
+          Learn More
+        </a>
+      </div>
+    </div>
+    
+    <!-- Floating Stats/Cards in Hero for Rich Aesthetics -->
+    <div class="hero-stats-wrapper fade-in-delay-3">
+      <div class="stat-card glass-card">
+        <div class="stat-icon cyan"><i class="fa-solid fa-user-graduate"></i></div>
+        <div>
+          <h3>Thousands</h3>
+          <p>Of Active Learners</p>
+        </div>
+      </div>
+      <div class="stat-card glass-card">
+        <div class="stat-icon purple"><i class="fa-solid fa-briefcase"></i></div>
+        <div>
+          <h3>Industry-Oriented</h3>
+          <p>Practical Internships</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Ecosystem Mission Section -->
+  <section id="about" class="about-section">
+    <div class="about-container">
+      <div class="about-text-content reveal-on-scroll">
+        <div class="badge">
+          <span class="badge-dot"></span>
+          Who We Are
+        </div>
+        <h2 class="section-title">Welcome to <span class="text-gradient">INNOVEXA CATALYST</span></h2>
+        
+        <p class="about-p highlight-p">
+          In today's competitive world, students need more than classroom education. They need practical experience, industry exposure, mentorship, and real-world projects that prepare them for successful careers.
+        </p>
+        
+        <p class="about-p">
+          INNOVEXA CATALYST provides a structured pathway for aspiring professionals to develop technical expertise, enhance problem-solving abilities, and gain hands-on experience through industry-oriented internship programs.
+        </p>
+
+        <p class="about-p">
+          Our platform empowers students to learn emerging technologies, work on impactful projects, collaborate with mentors, and build portfolios that showcase their skills to future employers. Whether your passion lies in Artificial Intelligence, Machine Learning, Data Science, Full Stack Development, or Technical Support, our programs are designed to help you grow with confidence and purpose.
+        </p>
+
+        <div class="track-pills">
+          <span class="pill"><i class="fa-solid fa-brain"></i> AI & Deep Learning</span>
+          <span class="pill"><i class="fa-solid fa-chart-line"></i> Data Science</span>
+          <span class="pill"><i class="fa-solid fa-code"></i> Full Stack Dev</span>
+          <span class="pill"><i class="fa-solid fa-headset"></i> Tech Support</span>
+        </div>
+      </div>
+
+      <!-- Pillars grid: Learn, Build, Innovate, Grow -->
+      <div class="pillars-container reveal-on-scroll">
+        <div class="pillar-card glass-card">
+          <div class="pillar-num">01</div>
+          <div class="pillar-icon"><i class="fa-solid fa-book-open"></i></div>
+          <h3>Learn</h3>
+          <p>Access carefully curated learning resources, technical materials, and professional guidance to build a solid foundation.</p>
+        </div>
+
+        <div class="pillar-card glass-card">
+          <div class="pillar-num">02</div>
+          <div class="pillar-icon"><i class="fa-solid fa-hammer"></i></div>
+          <h3>Build</h3>
+          <p>Apply technical knowledge directly to project-based experiences designed around actual industry demands.</p>
+        </div>
+
+        <div class="pillar-card glass-card">
+          <div class="pillar-num">03</div>
+          <div class="pillar-icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <h3>Innovate</h3>
+          <p>Solve real-world challenges under the guidance of industry mentors and develop a mindset of creative problem solving.</p>
+        </div>
+
+        <div class="pillar-card glass-card">
+          <div class="pillar-num">04</div>
+          <div class="pillar-icon"><i class="fa-solid fa-circle-up"></i></div>
+          <h3>Grow</h3>
+          <p>Build portfolios that showcase your competency, expand your professional network, and accelerate long-term career growth.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Extra Mission Statements from the text -->
+    <div class="about-extra-narrative reveal-on-scroll">
+      <div class="narrative-box glass-card">
+        <div class="narrative-icon"><i class="fa-solid fa-bullseye"></i></div>
+        <h3>Our Dedicated Mission</h3>
+        <p>
+          Our mission is to nurture future innovators, developers, analysts, and technology leaders by providing a platform that encourages learning, creativity, and professional development. Students gain exposure to real-world challenges while developing the technical and soft skills required to thrive in modern workplaces.
+        </p>
+      </div>
+
+      <div class="narrative-box glass-card">
+        <div class="narrative-icon"><i class="fa-solid fa-users"></i></div>
+        <h3>Guiding Opportunities</h3>
+        <p>
+          We believe that every student deserves access to quality learning opportunities, practical training, and professional guidance. Through carefully curated learning resources, project-based experiences, and continuous performance tracking, we create an environment where innovation meets opportunity.
+        </p>
+      </div>
+    </div>
+
+    <!-- Action Banner -->
+    <div class="action-banner glass-card reveal-on-scroll">
+      <div class="banner-content">
+        <h2>The future belongs to those who are ready to create it.</h2>
+        <p>At INNOVEXA CATALYST, we are committed to helping learners unlock their full potential and achieve success.</p>
+      </div>
+      <button class="btn btn-primary btn-large trigger-modal">Join Ecosystem Today</button>
+    </div>
+  </section>
+
+  <!-- Focus Areas / Specializations Section -->
+  <section id="tracks" class="features-section">
+    <div class="section-header reveal-on-scroll">
+      <h2 class="section-title">Core Focus Areas</h2>
+      <p class="section-subtitle">Accelerate your capability across modern domains with target tasks and metrics.</p>
+    </div>
+    
+    <div class="features-grid">
+      <!-- Card 1 -->
+      <div class="feature-card glass-card reveal-on-scroll">
+        <div class="card-glow"></div>
+        <div class="card-icon">
+          <i class="fa-solid fa-brain"></i>
+        </div>
+        <h3 class="card-title">Artificial Intelligence & ML</h3>
+        <p class="card-description">
+          Build, fine-tune, and evaluate deep learning architectures and predictive models for practical deployment.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="feature-card glass-card reveal-on-scroll">
+        <div class="card-glow"></div>
+        <div class="card-icon">
+          <i class="fa-solid fa-chart-pie"></i>
+        </div>
+        <h3 class="card-title">Data Science & Analytics</h3>
+        <p class="card-description">
+          Orchestrate big data streams, design ETL processes, and compute analytics over large-scale datasets.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="feature-card glass-card reveal-on-scroll">
+        <div class="card-glow"></div>
+        <div class="card-icon">
+          <i class="fa-solid fa-code"></i>
+        </div>
+        <h3 class="card-title">Full Stack Development</h3>
+        <p class="card-description">
+          Develop dynamic state-of-the-art responsive frontends, backend server components, and restful APIs.
+        </p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="feature-card glass-card reveal-on-scroll">
+        <div class="card-glow"></div>
+        <div class="card-icon">
+          <i class="fa-solid fa-headset"></i>
+        </div>
+        <h3 class="card-title">Technical Support Engineering</h3>
+        <p class="card-description">
+          Manage system infrastructure, handle client integrations, and solve complex system-level operations.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Timeline Section -->
+  <section id="process" class="process-section">
+    <div class="section-header reveal-on-scroll">
+      <h2 class="section-title">Pathway to Success</h2>
+      <p class="section-subtitle">A structured process designed to transition students into prepared technology professionals.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item reveal-on-scroll">
+        <div class="timeline-number">01</div>
+        <div class="timeline-content glass-card">
+          <h3>Apply & Take Assessment</h3>
+          <p>Choose your pathway and take the benchmark skills test to outline your readiness.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal-on-scroll" data-delay="1">
+        <div class="timeline-number">02</div>
+        <div class="timeline-content glass-card">
+          <h3>Receive Mentorship</h3>
+          <p>Receive curriculum guidance, resources, and live support from seasoned tech experts.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal-on-scroll" data-delay="2">
+        <div class="timeline-number">03</div>
+        <div class="timeline-content glass-card">
+          <h3>Build Live Projects</h3>
+          <p>Implement practical solutions, write clean code, and commit to active repositories.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal-on-scroll" data-delay="3">
+        <div class="timeline-number">04</div>
+        <div class="timeline-content glass-card">
+          <h3>Launch Your Career</h3>
+          <p>Get recognized by top employers using verified practical project experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Get Started Modal -->
+  <div class="modal-overlay" id="options-modal">
+    <div class="modal-wrapper glass-card">
+      <button class="modal-close" id="close-modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      
+      <div class="modal-header">
+        <div class="modal-badge"><i class="fa-solid fa-rocket"></i> GET STARTED</div>
+        <h2 class="modal-title">Select Internship Program</h2>
+        <p class="modal-subtitle">Choose your track to begin the assessment.</p>
+      </div>
+
+      <div class="modal-options">
+        <!-- Main Target Option -->
+        <div class="option-item target-option" id="ml-ds-intern-option">
+          <div class="option-glow"></div>
+          <div class="option-left">
+            <div class="option-icon">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <div class="option-details">
+              <h3>Machine Learning & Data Science Intern</h3>
+              <p>Work on production ML models, LLMs, and big data pipelines.</p>
+              <div class="option-meta">
+                <span><i class="fa-solid fa-clock"></i> Take benchmark assessment</span>
+                <span><i class="fa-solid fa-location-dot"></i> Test Online</span>
+              </div>
+            </div>
+          </div>
+          <div class="option-action">
+            <span class="action-btn">
+              Take the Test <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- Secondary Option 1 -->
+        <div class="option-item target-option" id="full-stack-intern-option">
+          <div class="option-glow"></div>
+          <div class="option-left">
+            <div class="option-icon">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <div class="option-details">
+              <h3>Full Stack Development Intern</h3>
+              <p>Build interactive interfaces, API gateways, and web infrastructures.</p>
+              <div class="option-meta">
+                <span><i class="fa-solid fa-clock"></i> Take benchmark assessment</span>
+                <span><i class="fa-solid fa-location-dot"></i> Test Online</span>
+              </div>
+            </div>
+          </div>
+          <div class="option-action">
+            <span class="action-btn">
+              Take the Test <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- Secondary Option 2 -->
+        <div class="option-item disabled-option">
+          <div class="option-left">
+            <div class="option-icon">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+            <div class="option-details">
+              <h3>Technical Support Intern</h3>
+              <p>Solve system deployment workflows, client questions, and configurations.</p>
+              <div class="option-meta">
+                <span class="locked-badge"><i class="fa-solid fa-lock"></i> Applications Open Soon</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="logo.jpg" alt="INNOVEXA CATALYST Logo" class="logo-img">
+          <span class="logo-text">INNOVEXA <span>CATALYST</span></span>
+        </div>
+        <p>Bridging academic foundations with industrial technology capabilities.</p>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 INNOVEXA CATALYST Ecosystem. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
