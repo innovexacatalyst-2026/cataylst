@@ -288,3 +288,4 @@ if (fullStackOptionButton) {
     }, 250);
   });
 }
+
