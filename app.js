@@ -289,3 +289,27 @@ if (fullStackOptionButton) {
   });
 }
 
+// ==========================================================================
+// WORK ACCESS DROPDOWN INTERACTION
+// ==========================================================================
+const dropdownToggle = document.querySelector('.dropdown-toggle');
+if (dropdownToggle) {
+  dropdownToggle.addEventListener('click', (e) => {
+    // Enable toggle interaction on touch screens or small devices
+    if (window.innerWidth <= 768 || ('ontouchstart' in window)) {
+      e.preventDefault();
+      e.stopPropagation();
+      const parent = dropdownToggle.parentElement;
+      parent.classList.toggle('active');
+    }
+  });
+
+  // Close dropdown when clicking outside
+  document.addEventListener('click', (e) => {
+    const parent = dropdownToggle.parentElement;
+    if (parent && !parent.contains(e.target)) {
+      parent.classList.remove('active');
+    }
+  });
+}
+
