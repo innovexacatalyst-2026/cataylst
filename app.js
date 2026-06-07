@@ -223,9 +223,11 @@ const openModalButtons = document.querySelectorAll('.trigger-modal');
 const closeModalButton = document.getElementById('close-modal');
 const mlDsOptionButton = document.getElementById('ml-ds-intern-option');
 const fullStackOptionButton = document.getElementById('full-stack-intern-option');
+const mobileAppOptionButton = document.getElementById('mobile-app-intern-option');
 
 const ML_DS_REDIRECT_URL = "https://docs.google.com/forms/d/1-FY825f-qhcLml7phm48E6XKqDWFA6-w0LVvUhqJH3c/alreadyresponded?edit_requested=true";
 const FULL_STACK_REDIRECT_URL = "https://docs.google.com/forms/d/173defIlTR2-1zOfQWlXsmgt-cRZSSxCiFEeODGggeDs/viewform?edit_requested=true#settings";
+const MOBILE_APP_REDIRECT_URL = "https://docs.google.com/forms/d/e/1FAIpQLSdf7wDT5wfYSqUDxWQipehWdQKU5ioOfFrY4_7JdDDFdJGEIA/viewform";
 
 // Open Modal logic
 function openModal() {
@@ -285,6 +287,20 @@ if (fullStackOptionButton) {
     
     setTimeout(() => {
       window.location.href = FULL_STACK_REDIRECT_URL;
+    }, 250);
+  });
+}
+
+// Interactive redirection choice for Mobile App Development
+if (mobileAppOptionButton) {
+  mobileAppOptionButton.addEventListener('click', () => {
+    // Add a nice visual flash/click animation before redirecting
+    mobileAppOptionButton.style.transform = 'scale(0.98)';
+    mobileAppOptionButton.style.borderColor = '#00f2fe';
+    mobileAppOptionButton.style.boxShadow = '0 0 30px rgba(0, 242, 254, 0.4)';
+    
+    setTimeout(() => {
+      window.location.href = MOBILE_APP_REDIRECT_URL;
     }, 250);
   });
 }
